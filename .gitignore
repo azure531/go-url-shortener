@@ -1,0 +1,11 @@
+# Binaries
+main
+main.exe
+*.exe
+
+# Dependencies
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
